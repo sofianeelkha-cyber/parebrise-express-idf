@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d98b"/><stop offset=".55" stop-color="#e3b04b"/><stop offset="1" stop-color="#b8862e"/>
+    </linearGradient>
+    <radialGradient id="bg" cx=".5" cy=".35" r=".75">
+      <stop offset="0" stop-color="#18234a"/><stop offset="1" stop-color="#0a1128"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <g transform="translate(290 150) scale(4)">
+    <g stroke="#e3b04b" stroke-width="5" stroke-linecap="round">
+      <line x1="10" y1="52" x2="24" y2="52"/><line x1="14" y1="64" x2="26" y2="64"/><line x1="18" y1="76" x2="28" y2="76"/>
+    </g>
+    <path d="M44 34 Q70 27 96 34 Q101 35 102 40 L108 82 Q109 88 103 88 L38 88 Q32 88 33 82 L39 40 Q40 35 44 34 Z" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M58 76 L82 46" stroke="#f6d98b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M72 78 L88 58" stroke="#f6d98b" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  </g>
+  <g font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="540" y="680" font-size="104" font-weight="800" fill="#ffffff" letter-spacing="6">PARE BRISE</text>
+    <text x="540" y="800" font-size="104" font-weight="800" fill="url(#g)" letter-spacing="6">EXPRESS</text>
+    <line x1="330" y1="872" x2="440" y2="872" stroke="#e3b04b" stroke-width="4"/>
+    <line x1="640" y1="872" x2="750" y2="872" stroke="#e3b04b" stroke-width="4"/>
+    <text x="540" y="888" font-size="46" font-weight="700" fill="#e3b04b" letter-spacing="10">IDF</text>
+  </g>
+</svg>
