@@ -415,11 +415,11 @@ document.querySelectorAll(".js-form").forEach(form=>{
     try{
       const r=await fetch("https://formsubmit.co/ajax/"+CONFIG.email,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});
       const j=await r.json().catch(()=>({}));
-      if(!r.ok || j.success==="false" || j.success===false) throw new Error();
+      if(!r.ok || j.success==="false" || j.success===false) throw new Error(j.message||("HTTP "+r.status));
       msg.textContent="✅ Merci "+(data["Prénom"]||"")+" ! Votre demande est bien envoyée, un conseiller vous rappelle très vite.";
       msg.className="msg ok"; form.reset();
     }catch(err){
-      msg.innerHTML="Oups, l'envoi n'a pas fonctionné. Appelez-nous au <a href='tel:"+CONFIG.phone+"'>"+fmtPhone(CONFIG.phone)+"</a> ou écrivez-nous sur WhatsApp.";
+      msg.innerHTML="Oups, l'envoi n'a pas fonctionné. Appelez-nous au <a href='tel:"+CONFIG.phone+"'>"+fmtPhone(CONFIG.phone)+"</a> ou écrivez-nous sur WhatsApp.<br><small style='font-weight:400;opacity:.7'>"+String(err&&err.message||"").replace(/</g,"&lt;")+"</small>";
       msg.className="msg ko";
     }finally{btn.disabled=false; btn.textContent=t;}
   });
