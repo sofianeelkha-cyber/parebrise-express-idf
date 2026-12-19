@@ -105,19 +105,20 @@
   .gav{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:var(--sky);display:grid;place-items:center;font-weight:800;font-size:1.1rem}
   .gcard{overflow:hidden}
   .vtc{background:linear-gradient(180deg,#0a1128,#141d3d);color:#fff;border-top:3px solid var(--blue);border-bottom:3px solid var(--blue)}
-  .vtc .sec-title p{color:#c9d3e3}
-  .vtc .tile{background:rgba(255,255,255,.06);border-color:rgba(233,191,98,.3);color:#fff;box-shadow:none}
-  .vtc .tile p{color:#c9d3e3}
-  .vtc-photo{margin:0 0 28px;border-radius:var(--r);overflow:hidden;border:1px solid rgba(233,191,98,.35);position:relative}
-  .vtc-photo img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
-  .vtc-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 14px;background:linear-gradient(transparent,rgba(10,17,40,.92));font-weight:600;font-size:.95rem}
-  @media(max-width:560px){.vtc-photo img{aspect-ratio:4/3}.vtc-photo figcaption{font-size:.85rem}}
-  @media(max-width:560px){.vtc .grid4{grid-template-columns:1fr 1fr;gap:12px}.vtc .tile{padding:16px}.vtc .tile h3{font-size:1rem}.vtc .tile p{font-size:.85rem}.vtc .tile .ico{font-size:1.4rem;margin-bottom:6px}}
   .contact-strip{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
   .contact-strip a{color:#fff;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid rgba(233,191,98,.4);padding:8px 14px;border-radius:999px;font-weight:600;font-size:.9rem;word-break:break-all}
   .contact-strip a.js-tel::before{content:'📞 '}.contact-strip a.js-mail::before{content:'✉️ '}
-  .vtc-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
-  .vtc-note{text-align:center;color:#b7c6d8;font-size:.85rem;margin-top:14px}
+  .vtc-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+  @media(max-width:900px){.vtc-grid{grid-template-columns:minmax(0,1fr);gap:28px}}
+  .vtc-media{position:relative;padding-bottom:40px}
+  .vtc-main{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);display:block}
+  .vtc-inset{position:absolute;right:-10px;bottom:0;width:46%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:4px solid #0a1128;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  @media(max-width:900px){.vtc-inset{right:8px}}
+  .vtc-text h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:6px 0 12px}
+  .vtc-text p{color:#c9d3e3}
+  .vtc-models{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px}
+  .vtc-models span{border:1px solid rgba(233,191,98,.35);color:#e9bf62;padding:5px 12px;border-radius:999px;font-size:.82rem;font-weight:600}
+  .vtc-cta{display:flex;flex-wrap:wrap;gap:12px}
   .ghint{font-size:.85rem;color:var(--blue);font-weight:600;margin-top:6px;min-height:1em}
   .msg .gcard{margin-top:12px;max-width:none}
   /* Zones */
@@ -206,7 +207,7 @@
         <li>Garage partenaire le plus proche de chez vous</li>
         <li>Démarches assurance bris de glace prises en charge</li>
         <li>Vitrage de qualité équivalente à l'origine</li>
-        <li><a href="#vtc" style="color:inherit"><b>Chauffeurs VTC & taxis : service prioritaire</b></a></li>
+        <li><a href="#vtc" style="color:inherit"><b>Chauffeurs VTC & taxis bienvenus</b></a></li>
       </ul>
     </div>
 
@@ -265,24 +266,21 @@
 
 <!-- VTC -->
 <section id="vtc" class="vtc">
-  <div class="wrap">
-    <div class="sec-title">
+  <div class="wrap vtc-grid">
+    <div class="vtc-media">
+      <img class="vtc-main" src="img/vtc.jpg" alt="Chauffeur VTC ouvrant la portière de sa berline noire à une cliente" loading="lazy">
+      <img class="vtc-inset" src="img/vtc-2.jpg" alt="Chauffeur VTC au volant" loading="lazy">
+    </div>
+    <div class="vtc-text">
       <span class="badge">🚖 Chauffeurs VTC & taxis</span>
-      <h2>Partenaire des chauffeurs VTC</h2>
-      <p>Votre voiture, c'est votre outil de travail : chaque journée immobilisée, c'est du chiffre d'affaires perdu. Nous vous remettons sur la route au plus vite.</p>
+      <h2>Les chauffeurs VTC roulent avec nous</h2>
+      <p>Berlines, vans, hybrides : nous connaissons vos véhicules et le rythme de votre métier. Un appel, un créneau qui vous arrange, et vous reprenez la route.</p>
+      <div class="vtc-models"><span>Toyota</span><span>Tesla</span><span>Mercedes</span><span>Skoda</span><span>Kia</span><span>Hyundai</span><span>Peugeot</span></div>
+      <div class="vtc-cta">
+        <a class="btn btn-primary js-vtc" href="#devis">Je suis chauffeur, être rappelé</a>
+        <a class="btn btn-wa js-wa-vtc" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
     </div>
-    <figure class="vtc-photo"><img src="img/vtc.jpg" alt="Berline noire de chauffeur VTC dans une rue de Paris" loading="lazy"><figcaption>Berlines, vans, hybrides : des chauffeurs VTC et taxis d'Île-de-France nous confient leur véhicule.</figcaption></figure>
-    <div class="grid4">
-      <div class="tile"><div class="ico">⏱️</div><h3>Rappel prioritaire</h3><p>Votre demande passe en priorité. Rendez-vous calé sur votre planning, en dehors de vos heures de pointe.</p></div>
-      <div class="tile"><div class="ico">🛡️</div><h3>Assurance tous risques</h3><p>La plupart des VTC sont assurés tous risques, bris de glace compris. Nous gérons les démarches avec votre assureur.</p></div>
-      <div class="tile"><div class="ico">📍</div><h3>Garage proche</h3><p>Vous êtes orienté vers le garage partenaire le plus proche de chez vous, avec un agent dédié sur place.</p></div>
-      <div class="tile"><div class="ico">🧾</div><h3>Facture pro</h3><p>Facture au nom de votre société pour votre comptabilité. Berlines, hybrides et électriques, caméras et capteurs compris.</p></div>
-    </div>
-    <div class="vtc-cta">
-      <a class="btn btn-primary js-vtc" href="#devis">Je suis chauffeur VTC, être rappelé</a>
-      <a class="btn btn-wa js-wa-vtc" href="#" target="_blank" rel="noopener">WhatsApp VTC</a>
-    </div>
-    <p class="vtc-note">Indépendant, en société ou en flotte : un seul numéro pour tous vos véhicules.</p>
   </div>
 </section>
 
@@ -402,7 +400,7 @@
     <div class="sec-title"><h2>Questions fréquentes</h2></div>
     <details><summary>Mon assurance prend-elle en charge le remplacement ?</summary><p>Si votre contrat comprend une garantie bris de glace, le remplacement est en général pris en charge, éventuellement après une franchise selon votre contrat. Notre conseiller vérifie cela avec vous lors de l'appel.</p></details>
     <details><summary>Ai-je le choix du réparateur ?</summary><p>Oui. La loi vous permet de choisir librement votre réparateur, même si votre assureur vous en recommande un.</p></details>
-    <details><summary>Je suis chauffeur VTC : combien de temps mon véhicule est-il immobilisé ?</summary><p>L'intervention dure en général 1 à 2 heures, plus le temps de séchage de la colle. Nous fixons le rendez-vous avec vous pour limiter la perte d'activité, par exemple en début de journée ou pendant vos heures creuses. Si vous êtes assuré tous risques, la garantie bris de glace couvre généralement le remplacement : notre conseiller le vérifie avec vous.</p></details>
+    <details><summary>Je suis chauffeur VTC : combien de temps mon véhicule est-il immobilisé ?</summary><p>L'intervention dure en général 1 à 2 heures, plus le temps de séchage de la colle. Nous fixons le rendez-vous avec vous pour limiter la perte d'activité, par exemple en début de journée ou pendant vos heures creuses.</p></details>
     <details><summary>Où a lieu l'intervention ?</summary><p>Dans l'un de nos garages partenaires en Île-de-France. Selon votre code postal, nous vous orientons automatiquement vers le plus proche de chez vous et vous indiquons le prénom de l'agent à demander en arrivant.</p></details>
     <details><summary>Combien de temps dure l'intervention ?</summary><p>Comptez en général 1 à 2 heures pour un pare-brise, plus le temps de séchage de la colle avant de reprendre la route.</p></details>
     <details><summary>Mon pare-brise a une caméra ou des capteurs, est-ce un problème ?</summary><p>Non. Précisez-le dans le formulaire : le calibrage des aides à la conduite est réalisé lorsque le véhicule l'exige.</p></details>
