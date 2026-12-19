@@ -113,6 +113,9 @@
   .vtc-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 14px;background:linear-gradient(transparent,rgba(10,17,40,.92));font-weight:600;font-size:.95rem}
   @media(max-width:560px){.vtc-photo img{aspect-ratio:4/3}.vtc-photo figcaption{font-size:.85rem}}
   @media(max-width:560px){.vtc .grid4{grid-template-columns:1fr 1fr;gap:12px}.vtc .tile{padding:16px}.vtc .tile h3{font-size:1rem}.vtc .tile p{font-size:.85rem}.vtc .tile .ico{font-size:1.4rem;margin-bottom:6px}}
+  .contact-strip{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+  .contact-strip a{color:#fff;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid rgba(233,191,98,.4);padding:8px 14px;border-radius:999px;font-weight:600;font-size:.9rem;word-break:break-all}
+  .contact-strip a.js-tel::before{content:'📞 '}.contact-strip a.js-mail::before{content:'✉️ '}
   .vtc-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
   .vtc-note{text-align:center;color:#b7c6d8;font-size:.85rem;margin-top:14px}
   .ghint{font-size:.85rem;color:var(--blue);font-weight:600;margin-top:6px;min-height:1em}
@@ -310,7 +313,8 @@
 <!-- FULL FORM -->
 <section id="devis" class="devis">
   <div class="wrap form-wrap">
-    <div class="sec-title"><h2>Demande de rappel</h2><p>Remplissez ce formulaire : un conseiller vous rappelle pour organiser l'intervention.</p></div>
+    <div class="sec-title"><h2>Demande de rappel</h2><p>Remplissez ce formulaire : un conseiller vous rappelle pour organiser l'intervention.</p>
+      <div class="contact-strip"><a class="js-tel js-tel-text" href="#">Téléphone</a><a class="js-mail js-mail-text" href="#">E-mail</a></div></div>
     <div class="card">
       <form class="js-form" data-type="Demande complète">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
@@ -439,11 +443,11 @@
 <dialog id="legal">
   <h2>Mentions légales</h2>
   <h3>Éditeur du site</h3>
-  <p>Pare Brise Express IDF, SAS (société à associé unique) au capital de 1 000 €.<br>Siège social : 32 rue Vignon, 75009 Paris.<br>RCS Paris 994 661 239 · EUID FR7501.994661239.<br>Directeur de la publication : M. Elmehdi El Khattabi, Président.</p>
+  <p>Pare Brise Express IDF, SAS (société à associé unique) au capital de 1 000 €.<br>Siège social : 32 rue Vignon, 75009 Paris.<br>RCS Paris 994 661 239 · EUID FR7501.994661239.<br>Directeur de la publication : M. Elmehdi El Khattabi, Président.<br>Contact : <a class="js-tel js-tel-text" href="#">téléphone</a> · <a class="js-mail js-mail-text" href="#">e-mail</a></p>
   <h3>Hébergement</h3>
   <p class="js-host">Hébergeur : à compléter.</p>
   <h3>Données personnelles</h3>
-  <p>Les informations envoyées par le formulaire servent uniquement à vous recontacter au sujet de votre demande. Elles sont conservées 3 ans au plus après le dernier contact. Vous pouvez demander leur accès, rectification ou suppression en écrivant à l'adresse e-mail indiquée en bas de page.</p>
+  <p>Les informations envoyées par le formulaire servent uniquement à vous recontacter au sujet de votre demande. Elles sont conservées 3 ans au plus après le dernier contact. Vous pouvez demander leur accès, rectification ou suppression en écrivant à <a class="js-mail js-mail-text" href="#">notre adresse e-mail</a>.</p>
   <p style="margin-top:18px"><button class="btn btn-primary" onclick="document.getElementById('legal').close()">Fermer</button></p>
 </dialog>
 
