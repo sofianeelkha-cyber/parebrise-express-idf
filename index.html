@@ -68,13 +68,13 @@
   .steps{counter-reset:s}
   .steps .tile{position:relative;padding-top:52px}
   .steps .tile::before{counter-increment:s;content:counter(s);position:absolute;top:18px;left:24px;width:28px;height:28px;border-radius:50%;background:var(--blue);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:.9rem}
-  .dark{background:linear-gradient(rgba(10,17,40,.55),rgba(10,17,40,.75)),url(img/bg-abstract.jpg) center/cover no-repeat,var(--navy);color:#fff}
+  .dark{background:linear-gradient(180deg,#0a1128,#141d3d);color:#fff}
   .dark .tile{background:rgba(20,29,61,.72)!important;backdrop-filter:blur(6px);border-color:rgba(233,191,98,.25)!important}
   .dark .sec-title p{color:#b7c6d8}
   .dark .tile{background:var(--navy2);border-color:rgba(255,255,255,.08)}
   .dark .tile p{color:#b7c6d8}
 
-  .devis{background:linear-gradient(rgba(10,17,40,.7),rgba(10,17,40,.88)),url(img/bg-night.jpg) center/cover no-repeat,var(--navy);color:#fff}
+  .devis{background:linear-gradient(rgba(10,17,40,.9),rgba(10,17,40,.95)),url(img/bg-hero.jpg) center/cover no-repeat,var(--navy);color:#fff}
   .devis .sec-title p{color:#c9d3e3}
   /* Service cards with photo */
   .svc{padding:0;overflow:hidden}
@@ -104,10 +104,15 @@
   .gagent small{color:var(--muted)}
   .gav{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:var(--sky);display:grid;place-items:center;font-weight:800;font-size:1.1rem}
   .gcard{overflow:hidden}
-  .vtc{background:linear-gradient(135deg,rgba(10,17,40,.93),rgba(20,29,61,.86)),url(img/bg-night.jpg) center/cover no-repeat,var(--navy);color:#fff;border-top:3px solid var(--blue);border-bottom:3px solid var(--blue)}
+  .vtc{background:linear-gradient(180deg,#0a1128,#141d3d);color:#fff;border-top:3px solid var(--blue);border-bottom:3px solid var(--blue)}
   .vtc .sec-title p{color:#c9d3e3}
   .vtc .tile{background:rgba(255,255,255,.06);border-color:rgba(233,191,98,.3);color:#fff;box-shadow:none}
   .vtc .tile p{color:#c9d3e3}
+  .vtc-photo{margin:0 0 28px;border-radius:var(--r);overflow:hidden;border:1px solid rgba(233,191,98,.35);position:relative}
+  .vtc-photo img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+  .vtc-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 14px;background:linear-gradient(transparent,rgba(10,17,40,.92));font-weight:600;font-size:.95rem}
+  @media(max-width:560px){.vtc-photo img{aspect-ratio:4/3}.vtc-photo figcaption{font-size:.85rem}}
+  @media(max-width:560px){.vtc .grid4{grid-template-columns:1fr 1fr;gap:12px}.vtc .tile{padding:16px}.vtc .tile h3{font-size:1rem}.vtc .tile p{font-size:.85rem}.vtc .tile .ico{font-size:1.4rem;margin-bottom:6px}}
   .vtc-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
   .vtc-note{text-align:center;color:#b7c6d8;font-size:.85rem;margin-top:14px}
   .ghint{font-size:.85rem;color:var(--blue);font-weight:600;margin-top:6px;min-height:1em}
@@ -231,14 +236,6 @@
   </div>
 </section>
 
-<!-- GALLERY -->
-<section style="padding-top:0">
-  <div class="wrap split">
-    <figure class="shot"><img src="img/impact.jpg" alt="Impact sur un pare-brise" loading="lazy"><figcaption><b>Un impact ?</b>Ne le laissez pas s'étendre : une fissure sur pare-brise peut faire échouer le contrôle technique.</figcaption></figure>
-    <figure class="shot"><img src="img/hero.jpg" alt="Techniciens posant un pare-brise à Paris" loading="lazy" style="object-position:center"><figcaption><b>Une pose soignée</b>Nettoyage, collage et contrôle de l'étanchéité par un technicien.</figcaption></figure>
-  </div>
-</section>
-
 <!-- STEPS -->
 <section class="dark">
   <div class="wrap">
@@ -271,6 +268,7 @@
       <h2>Partenaire des chauffeurs VTC</h2>
       <p>Votre voiture, c'est votre outil de travail : chaque journée immobilisée, c'est du chiffre d'affaires perdu. Nous vous remettons sur la route au plus vite.</p>
     </div>
+    <figure class="vtc-photo"><img src="img/vtc.jpg" alt="Taxis et VTC devant un garage partenaire, en attente d'un remplacement de pare-brise" loading="lazy"><figcaption>Taxis, VTC, vans et berlines : des chauffeurs professionnels nous confient leur véhicule chaque semaine.</figcaption></figure>
     <div class="grid4">
       <div class="tile"><div class="ico">⏱️</div><h3>Rappel prioritaire</h3><p>Votre demande passe en priorité. Rendez-vous calé sur votre planning, en dehors de vos heures de pointe.</p></div>
       <div class="tile"><div class="ico">🛡️</div><h3>Assurance tous risques</h3><p>La plupart des VTC sont assurés tous risques, bris de glace compris. Nous gérons les démarches avec votre assureur.</p></div>
