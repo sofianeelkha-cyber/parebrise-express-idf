@@ -104,6 +104,12 @@
   .gagent small{color:var(--muted)}
   .gav{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:var(--sky);display:grid;place-items:center;font-weight:800;font-size:1.1rem}
   .gcard{overflow:hidden}
+  .vtc{background:linear-gradient(135deg,rgba(10,17,40,.93),rgba(20,29,61,.86)),url(img/bg-night.jpg) center/cover no-repeat,var(--navy);color:#fff;border-top:3px solid var(--blue);border-bottom:3px solid var(--blue)}
+  .vtc .sec-title p{color:#c9d3e3}
+  .vtc .tile{background:rgba(255,255,255,.06);border-color:rgba(233,191,98,.3);color:#fff;box-shadow:none}
+  .vtc .tile p{color:#c9d3e3}
+  .vtc-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+  .vtc-note{text-align:center;color:#b7c6d8;font-size:.85rem;margin-top:14px}
   .ghint{font-size:.85rem;color:var(--blue);font-weight:600;margin-top:6px;min-height:1em}
   .msg .gcard{margin-top:12px;max-width:none}
   /* Zones */
@@ -192,6 +198,7 @@
         <li>Déplacement à domicile ou au bureau</li>
         <li>Démarches assurance bris de glace prises en charge</li>
         <li>Vitrage de qualité équivalente à l'origine</li>
+        <li><a href="#vtc" style="color:inherit"><b>Chauffeurs VTC & taxis : service prioritaire</b></a></li>
       </ul>
     </div>
 
@@ -256,6 +263,28 @@
   </div>
 </section>
 
+<!-- VTC -->
+<section id="vtc" class="vtc">
+  <div class="wrap">
+    <div class="sec-title">
+      <span class="badge">🚖 Chauffeurs VTC & taxis</span>
+      <h2>Partenaire des chauffeurs VTC</h2>
+      <p>Votre voiture, c'est votre outil de travail : chaque journée immobilisée, c'est du chiffre d'affaires perdu. Nous vous remettons sur la route au plus vite.</p>
+    </div>
+    <div class="grid4">
+      <div class="tile"><div class="ico">⏱️</div><h3>Rappel prioritaire</h3><p>Votre demande passe en priorité. Rendez-vous calé sur votre planning, en dehors de vos heures de pointe.</p></div>
+      <div class="tile"><div class="ico">🛡️</div><h3>Assurance tous risques</h3><p>La plupart des VTC sont assurés tous risques, bris de glace compris. Nous gérons les démarches avec votre assureur.</p></div>
+      <div class="tile"><div class="ico">📍</div><h3>Là où vous êtes</h3><p>À domicile, sur votre parking ou au garage partenaire le plus proche de chez vous.</p></div>
+      <div class="tile"><div class="ico">🧾</div><h3>Facture pro</h3><p>Facture au nom de votre société pour votre comptabilité. Berlines, hybrides et électriques, caméras et capteurs compris.</p></div>
+    </div>
+    <div class="vtc-cta">
+      <a class="btn btn-primary js-vtc" href="#devis">Je suis chauffeur VTC, être rappelé</a>
+      <a class="btn btn-wa js-wa-vtc" href="#" target="_blank" rel="noopener">WhatsApp VTC</a>
+    </div>
+    <p class="vtc-note">Indépendant, en société ou en flotte : un seul numéro pour tous vos véhicules.</p>
+  </div>
+</section>
+
 <!-- GARAGES -->
 <section id="garages" style="padding-top:0" hidden>
   <div class="wrap">
@@ -295,6 +324,15 @@
         <div class="row">
           <div class="field"><label>Téléphone <span class="req">*</span></label><input name="Téléphone" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78" pattern="^(\+33|0033|0)[1-9]([ .\-]?\d{2}){4}$"></div>
           <div class="field"><label>E-mail</label><input name="Email" type="email" autocomplete="email" placeholder="facultatif"></div>
+        </div>
+        <div class="field">
+          <label>Vous êtes <span class="req">*</span></label>
+          <div class="chips">
+            <input type="radio" id="p1" name="Profil" value="Particulier" required checked><label for="p1">Particulier</label>
+            <input type="radio" id="p2" name="Profil" value="Chauffeur VTC"><label for="p2">Chauffeur VTC</label>
+            <input type="radio" id="p3" name="Profil" value="Taxi"><label for="p3">Taxi</label>
+            <input type="radio" id="p4" name="Profil" value="Professionnel / flotte"><label for="p4">Pro / flotte</label>
+          </div>
         </div>
         <div class="row">
           <div class="field"><label>Code postal <span class="req">*</span></label><input name="Code postal" required inputmode="numeric" pattern="^\d{5}$"><div class="ghint"></div></div>
@@ -362,6 +400,7 @@
     <div class="sec-title"><h2>Questions fréquentes</h2></div>
     <details><summary>Mon assurance prend-elle en charge le remplacement ?</summary><p>Si votre contrat comprend une garantie bris de glace, le remplacement est en général pris en charge, éventuellement après une franchise selon votre contrat. Notre conseiller vérifie cela avec vous lors de l'appel.</p></details>
     <details><summary>Ai-je le choix du réparateur ?</summary><p>Oui. La loi vous permet de choisir librement votre réparateur, même si votre assureur vous en recommande un.</p></details>
+    <details><summary>Je suis chauffeur VTC : combien de temps mon véhicule est-il immobilisé ?</summary><p>L'intervention dure en général 1 à 2 heures, plus le temps de séchage de la colle. Nous fixons le rendez-vous avec vous pour limiter la perte d'activité, par exemple en début de journée ou pendant vos heures creuses. Si vous êtes assuré tous risques, la garantie bris de glace couvre généralement le remplacement : notre conseiller le vérifie avec vous.</p></details>
     <details><summary>Combien de temps dure l'intervention ?</summary><p>Comptez en général 1 à 2 heures pour un pare-brise, plus le temps de séchage de la colle avant de reprendre la route.</p></details>
     <details><summary>Mon pare-brise a une caméra ou des capteurs, est-ce un problème ?</summary><p>Non. Précisez-le dans le formulaire : le calibrage des aides à la conduite est réalisé lorsque le véhicule l'exige.</p></details>
     <details><summary>Un impact peut-il être réparé au lieu de remplacer le pare-brise ?</summary><p>Souvent oui, s'il est petit et hors du champ de vision du conducteur. Envoyez-nous une photo pour un avis rapide.</p></details>
@@ -436,6 +475,8 @@ const CONFIG = {
 const fmtPhone = p => p.replace(/(\d{2})(?=\d)/g,"$1 ");
 document.querySelectorAll(".js-tel").forEach(a=>a.href="tel:"+CONFIG.phone);
 document.querySelectorAll(".js-tel-text").forEach(a=>a.textContent=fmtPhone(CONFIG.phone));
+document.querySelectorAll(".js-wa-vtc").forEach(a=>a.href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("Bonjour, je suis chauffeur VTC et j'ai besoin d'un devis pour mon pare-brise."));
+document.querySelectorAll(".js-vtc").forEach(a=>a.addEventListener("click",()=>{const r=document.getElementById("p2"); if(r) r.checked=true;}));
 document.querySelectorAll(".js-wa").forEach(a=>a.href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("Bonjour, je souhaite un devis pour mon pare-brise."));
 document.querySelectorAll(".js-mail").forEach(a=>a.href="mailto:"+CONFIG.email);
 document.querySelectorAll(".js-mail-text").forEach(a=>a.textContent=CONFIG.email);
@@ -542,6 +583,7 @@ document.querySelectorAll(".js-form").forEach(form=>{
     const data=Object.fromEntries(new FormData(form));
     delete data._honey;
     data._subject="🚗 Nouvelle demande de rappel – "+(data["Prénom"]||"")+" "+(data["Nom"]||"")+" ("+(data["Code postal"]||"")+")";
+    if(data["Profil"] && data["Profil"]!=="Particulier") data._subject="🚖 "+data["Profil"].toUpperCase()+" – "+data._subject.replace(/^🚗 /,"");
     data._template="table";
     data._captcha="false";
     data["Type de demande"]=form.dataset.type;
